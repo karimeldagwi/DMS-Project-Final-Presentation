@@ -1,0 +1,5 @@
+1-Civic-ABC001-OilChange-03/01/2025-13750-92.75-AutoHub-23/04/2025-RoutineMaintenance
+1-Corolla-XYZ002-TireRotation-06/02/2025-15500-106.00-QuickFix-26/05/2025-FollowUpNeeded
+4-Tesla-TES123-BatteryChange-29/12/3001-20000-100.00-ServiceHub-21/12/2026-BadDates
+5-Camry-QRS004-ACService-12/04/2025--100-132.50-PrimeAuto-04/07/2025-NegativeMileage
+bad-row-with-missing-columns
